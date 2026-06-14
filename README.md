@@ -1,20 +1,58 @@
 # Hello, I'm Samuel Cardoso 👋
 
-Welcome to my profile, where psychology meets technology! With a solid background in **Psychology** and **Neuropsychology**, I've embarked on a fascinating journey into the realm of programming, exploring the intersection between human cognition and technology. Currently, I'm deeply immersed in studying **Artificial Intelligence (AI)**, aiming to understand and develop systems that can simulate aspects of human understanding and behavior.
+Welcome to my GitHub profile.
 
-## 🎓 My Academic Journey
+I'm a Psychology and Neuropsychology graduate currently transitioning into technology, with a strong interest in Python, Data Analysis, Machine Learning, and software development fundamentals.
+
+My background in human behaviour, research, and cognitive processes gives me a unique perspective when working with data and technology. I’m especially interested in using data to understand patterns, support better decisions, and build useful solutions.
+
+## 🎓 Background
 
 - **Bachelor's Degree in Psychology** from [UNIUBE](https://uniube.br/)
 - **Postgraduate Degree in Neuropsychology** at [Albert Einstein Israelita Hospital](https://www.einstein.br/Pages/Home.aspx)
+- **Currently studying Python, C, C++, Data Analysis, Machine Learning, and Cybersecurity fundamentals**
 
-## 💻 Tech & Coding
+## 💻 Tech Focus
 
-- 🌱 I'm currently deepening my knowledge in **Python**, **C**, **C++**, and exploring the world of **Hacking** with an ethical perspective. **Artificial Intelligence** has become my main focus of study and development, aiming to create AIs that can both simulate aspects of human cognition and offer innovative solutions to complex problems.
-- 👯 I'm looking to collaborate on **Open Source** projects and **Ethical Hacking** initiatives, especially those seeking to explore or integrate AI principles in an ethical and responsible manner.
+I’m currently developing my skills in:
 
-## 🌟 Projects & Interests
+- Python
+- C
+- C++
+- SQL
+- Data Analysis
+- Machine Learning fundamentals
+- Pandas, NumPy, Matplotlib
+- Git and GitHub
+- Cybersecurity fundamentals
 
-My interest in the intersection of technology and human psychology has grown exponentially, particularly in areas like AI ethics, digital well-being, and how technology can enhance cognitive functions. I am in the process of developing AIs that not only innovate in their technical capabilities but also consider the ethical and social implications of their application. If you're working on projects in these areas or need insights from a psychological perspective on AI, I'd love to collaborate.
+## 🌱 What I’m working on
+
+At the moment, I’m focused on building practical projects that show my progress in:
+
+- Data cleaning and analysis
+- Exploratory Data Analysis
+- Python automation
+- Machine Learning basics
+- Programming fundamentals with C and C++
+- Real-world datasets
+- Dashboards and visual reports
+
+## 🚀 Career Goals
+
+I’m currently preparing for future opportunities in Australia in areas such as:
+
+- Junior Data Analyst
+- Python Developer
+- Junior Machine Learning / Data Science roles
+- Software Development entry-level roles
+- Technology roles where analytical thinking and problem-solving are important
+
+## 🤝 Open to collaboration
+
+I’m open to collaborating on beginner-friendly open-source projects, data analysis projects, Python-based tools, and projects that help me improve my programming fundamentals.
+
+Thanks for visiting my profile!
 
 ## 📬 Let's Connect
 
